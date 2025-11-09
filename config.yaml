@@ -1,0 +1,21 @@
+threshold: 0.50
+model: hog
+camera_index: 0
+resize_ratio: 0.25
+mark_duplicates: false
+
+liveness:
+  enabled: true
+  ear_threshold: 0.21
+  consecutive_frames: 3
+  require_blink: false
+
+notifications:
+  slack_webhook: ""  # optional
+
+# Optional DB section (keep only if you use Postgres via utils/attendance_db.py)
+database:
+  enabled: false
+  url: "postgresql+psycopg://postgres:Amogh%403107@localhost:5432/attendance_db"
+  echo: false
+  create_tables: true

@@ -1,0 +1,12 @@
+opencv-python
+numpy
+pandas
+PyYAML
+streamlit
+fastapi
+uvicorn
+openpyxl
+matplotlib
+reportlab
+requests
+psycopg[binary]
